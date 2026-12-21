@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dev25bansal-ops.github.io/dev-bansal-portfolio/sitemap.xml
