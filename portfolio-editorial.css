@@ -6,7 +6,7 @@ html{scrollbar-gutter:auto}
 .site-header{z-index:20}
 .header-inner{min-height:67px;gap:12px}
 .site-brand-group{display:flex;align-items:center;gap:8px;min-width:0}
-.site-brand-group .brand{gap:0;line-height:1.2}
+.site-brand-group .brand{gap:0;line-height:1.2;min-height:28px}
 .avatar-entry,.avatar-open{display:grid;place-items:center;width:38px;height:38px;flex:none;padding:0;background:var(--soft);border:1px solid var(--line);border-radius:8px;color:var(--ink)}
 .avatar-entry:hover,.avatar-open:hover{background:var(--paper);border-color:var(--olive)}
 .avatar-entry img,.avatar-open img{width:100%;height:100%;object-fit:contain}
@@ -21,7 +21,7 @@ html:has(.folio-dialog[open]){overflow:hidden}
 .dialog-inner{padding:clamp(15px,3.2vw,38px)}
 .dialog-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:clamp(12px,2vw,20px)}
 .dialog-top .button{min-height:39px;padding:6px 9px}
-.folio-dialog h2{font-size:clamp(1.95rem,4.3vw,4rem);line-height:1;max-width:18ch;text-wrap:balance}
+.folio-dialog h2,.folio-dialog .dialog-title{font-size:clamp(1.95rem,4.3vw,4rem);line-height:1;max-width:18ch;text-wrap:balance}
 .directory-list{margin-block:16px 13px;border-top:1px solid var(--line)}
 .directory-list a{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 7px;border-bottom:1px solid var(--line);text-decoration:none}
 .directory-list a:hover,.directory-list a[aria-current]{background:var(--soft)}
@@ -33,7 +33,7 @@ html:has(.folio-dialog[open]){overflow:hidden}
 .avatar-preview{aspect-ratio:1.42;max-height:260px;position:relative;isolation:isolate;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:radial-gradient(ellipse,#e9f5bb,#ccdba0)}
 .avatar-preview img{width:96%;height:100%;object-fit:contain;inset:0 2%;position:absolute;filter:drop-shadow(0 8px 14px #1f351c55)}
 .avatar-orbit{position:absolute;inset:12% 18%;border-radius:50%;border:1px dashed #697e43;transform:rotate(-18deg)}
-.avatar-dialog h2{margin-top:14px}
+.avatar-dialog h2,.avatar-dialog .dialog-title{margin-top:14px}
 .avatar-dialog p[role=status]{margin-block:7px 11px;color:var(--muted)}
 .hero-inner{padding-bottom:clamp(25px,4vw,61px)}
 .signal-ribbon{position:relative;height:clamp(83px,10vw,128px);width:100%;display:grid;place-items:center;overflow:hidden;isolation:isolate;color:var(--ribbon-fill);margin-top:-3px;pointer-events:none}

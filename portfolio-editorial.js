@@ -127,8 +127,11 @@
       const view = value === 'list' ? 'list' : 'grid';
       archive.dataset.view = view;
       for (const b of viewButtons) b.setAttribute('aria-pressed', String(b.dataset.view === view));
-      if (view === 'grid') {
-        for (const row of rows) if (!row.querySelector(':scope > .viz')) row.prepend($('.quick-art', row).content.cloneNode(true));
+      for (const row of rows) {
+        const shown = row.querySelector(':scope > .viz');
+        if (view === 'grid') {
+          if (!shown) row.prepend($('.quick-art', row).content.cloneNode(true));
+        } else if (shown) shown.remove();
       }
       if (store) {
         const url = new URL(location.href);
